@@ -1,0 +1,6 @@
+node_modules/
+# Keep environment variables out of version control
+.env
+info.txt
+
+devbills-5b226-firebase-adminsdk-fbsvc-4753d83f62.json

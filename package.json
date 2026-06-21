@@ -1,0 +1,40 @@
+{
+  "name": "devbills_api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npx tsx watch src/server.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Alexsarantes2023/devbills_api.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Alexsarantes2023/devbills_api/issues"
+  },
+  "homepage": "https://github.com/Alexsarantes2023/devbills_api#readme",
+  "dependencies": {
+    "@fastify/cors": "^11.0.1",
+    "@prisma/client": "^6.8.2",
+    "dayjs": "^1.11.13",
+    "dotenv": "^16.5.0",
+    "fastify": "^5.3.3",
+    "firebase": "^11.10.0",
+    "firebase-admin": "^13.4.0",
+    "mongodb": "^6.16.0",
+    "zod": "^3.25.17",
+    "zod-to-json-schema": "^3.24.5"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "1.9.4",
+    "@types/node": "^22.15.18",
+    "prisma": "^6.8.2",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
